@@ -5,13 +5,14 @@ them, the supervisor who checks your numbers, and the insider who leaves you sti
 [dialtone](https://github.com/rixnobis/dialtone) is the proof of concept that plays them; the game works
 without any of this.
 
-The bank holds 2598 lines in 51 voices, up to three takes each, as 8000 Hz SPU ADPCM VAGs in `vag/`.
+The bank holds 3198 lines in 63 voices, up to three takes each, as 8000 Hz SPU ADPCM VAGs in `vag/`.
 The callers' lines were written by several contributors, one writer per caller.
 
 - `manifest.json` is the index a game should read. `voices[]` has each speaker (id, name, `tier`:
   residential, small_business or corporate, and the description its voice was designed from).
   `lines[]` has each line (`id`, `voice`, `tier`, `kind`, `text`, a delivery `tag`, and `takes`, the VAG
-  paths). `set` 1 is the first 44 lines, kept under their old ids; `set` 2 is this bank. Ids are stable:
+  paths). `set` 1 is the first 44 lines, kept under their old ids; `set` 2 is the bulk of the bank; `set` 3 is
+  twelve corporate callers for the upper floors (large business and the executives). Ids are stable:
   a later pass only appends, and bumps `version`.
 - Kinds: `greet` (they pick up), `hangup` (they hang up on you), `nosale` / `sale` (they listened),
   `odd` (an answering machine, a wrong guess about who you are, something at home), `callback` (they

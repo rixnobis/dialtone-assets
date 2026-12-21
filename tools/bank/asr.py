@@ -17,6 +17,6 @@ for k in range(0, len(ps), B):
     for p in part:
         y, sr = sf.read(p); ys.append((y.astype(np.float32), sr))
     inp = [librosa.resample(y, orig_sr=sr, target_sr=16000) for y, sr in ys]
-    outs = asr(inp, batch_size=32, generate_kwargs={"language": "english"})
+    outs = asr(inp, batch_size=int(__import__("os").environ.get("ASR_BS", "32")), generate_kwargs={"language": "english"})
     for p, (y, sr), o in zip(part, ys, outs): res[p.split("/")[-1]] = dict(text=o["text"].strip(), **meta(y, sr))
     json.dump(res, open(outp, "w"), indent=0); print("asr", k + len(part), "/", len(ps), flush=True)
