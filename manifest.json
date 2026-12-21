@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "rate": 8000,
  "format": "VAG, SPU ADPCM mono, telephone band 300-3400 Hz",
  "tiers": [
@@ -1789,11 +1789,11 @@
    "tier": "corporate",
    "home": "Board member who dials in to meetings from a golf course.",
    "temper": "Jovial, loud, wind in the microphone, never quite listening.",
-   "description": "A man in his mid fifties with a loud, jovial, booming mid-low voice. Low pitch. Hearty and distracted.",
+   "description": "A man in his mid fifties with a deep, low bass-baritone voice. Low pitch. Relaxed, unhurried, slightly gravelly.",
    "target_f0_hz": 115,
    "ref": "voices/c61.wav",
-   "ref_text": "Marcus! Who's this? Hang on, I'm on the ninth. Talk fast, I'm about to tee off and the wind's picking up.",
-   "design": "set 3 design seed 7, 231.1 Hz",
+   "ref_text": "Marcus Reyes. Who is this? Hold on, I am out on the ninth. Keep it short, the wind is picking up out here.",
+   "design": "set 4 design seed 7, 121.7 Hz",
    "deliveries": {
     "hush": {
      "ref": "voices/c61_hush.wav",
@@ -1805,6 +1805,21 @@
     }
    },
    "set": 3
+  },
+  {
+   "id": "c62",
+   "name": "The new hire",
+   "age": 23,
+   "tier": "corporate",
+   "home": "First day. Doesn't remember applying.",
+   "temper": "Polite, uncertain, a little too quiet.",
+   "description": "A young woman in her early twenties, polite and uncertain, speaking quietly and a little slowly. Soft medium pitch.",
+   "target_f0_hz": 205,
+   "ref": "voices/c62.wav",
+   "ref_text": "Hello. Sorry, I think this is the right number. It's my first day, and nobody told me where to sit.",
+   "design": "set 4 design seed 77, 218.7 Hz",
+   "deliveries": {},
+   "set": 4
   }
  ],
  "lines": [
@@ -95579,15 +95594,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.04,
+     "dur": 3.52,
      "asr_match": 1.0
     },
     {
-     "dur": 3.04,
+     "dur": 3.52,
      "asr_match": 1.0
     },
     {
-     "dur": 2.96,
+     "dur": 3.44,
      "asr_match": 1.0
     }
    ]
@@ -95609,16 +95624,16 @@
    ],
    "take_info": [
     {
-     "dur": 3.84,
-     "asr_match": 0.9
+     "dur": 4.4,
+     "asr_match": 1.0
     },
     {
-     "dur": 3.76,
-     "asr_match": 0.857
+     "dur": 4.08,
+     "asr_match": 1.0
     },
     {
-     "dur": 3.6,
-     "asr_match": 0.857
+     "dur": 4.96,
+     "asr_match": 1.0
     }
    ]
   },
@@ -95639,15 +95654,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.88,
-     "asr_match": 1.0
-    },
-    {
-     "dur": 2.88,
-     "asr_match": 1.0
-    },
-    {
      "dur": 2.96,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.64,
      "asr_match": 1.0
     }
    ]
@@ -95669,15 +95684,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.44,
+     "dur": 4.48,
      "asr_match": 1.0
     },
     {
-     "dur": 3.44,
+     "dur": 3.92,
      "asr_match": 1.0
     },
     {
-     "dur": 3.12,
+     "dur": 4.72,
      "asr_match": 1.0
     }
    ]
@@ -95699,7 +95714,7 @@
    ],
    "take_info": [
     {
-     "dur": 2.88,
+     "dur": 2.96,
      "asr_match": 1.0
     },
     {
@@ -95707,7 +95722,7 @@
      "asr_match": 1.0
     },
     {
-     "dur": 2.72,
+     "dur": 3.04,
      "asr_match": 1.0
     }
    ]
@@ -95729,16 +95744,16 @@
    ],
    "take_info": [
     {
-     "dur": 3.84,
-     "asr_match": 0.75
+     "dur": 3.68,
+     "asr_match": 0.875
     },
     {
-     "dur": 3.84,
-     "asr_match": 0.75
+     "dur": 3.2,
+     "asr_match": 0.875
     },
     {
-     "dur": 4.0,
-     "asr_match": 0.75
+     "dur": 5.44,
+     "asr_match": 0.875
     }
    ]
   },
@@ -95759,15 +95774,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.24,
+     "dur": 2.72,
      "asr_match": 1.0
     },
     {
-     "dur": 2.24,
+     "dur": 2.64,
      "asr_match": 1.0
     },
     {
-     "dur": 2.16,
+     "dur": 2.56,
      "asr_match": 1.0
     }
    ]
@@ -95789,15 +95804,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.0,
+     "dur": 2.8,
      "asr_match": 1.0
     },
     {
-     "dur": 2.08,
+     "dur": 2.8,
      "asr_match": 1.0
     },
     {
-     "dur": 1.84,
+     "dur": 2.24,
      "asr_match": 1.0
     }
    ]
@@ -95819,15 +95834,15 @@
    ],
    "take_info": [
     {
+     "dur": 3.6,
+     "asr_match": 1.0
+    },
+    {
      "dur": 4.08,
      "asr_match": 1.0
     },
     {
-     "dur": 3.76,
-     "asr_match": 1.0
-    },
-    {
-     "dur": 3.68,
+     "dur": 3.12,
      "asr_match": 1.0
     }
    ]
@@ -95849,15 +95864,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.6,
-     "asr_match": 1.0
-    },
-    {
-     "dur": 3.2,
+     "dur": 3.52,
      "asr_match": 1.0
     },
     {
      "dur": 3.68,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.28,
      "asr_match": 1.0
     }
    ]
@@ -95879,15 +95894,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.36,
+     "dur": 4.0,
      "asr_match": 1.0
     },
     {
-     "dur": 3.44,
+     "dur": 4.0,
      "asr_match": 1.0
     },
     {
-     "dur": 3.12,
+     "dur": 4.08,
      "asr_match": 1.0
     }
    ]
@@ -95909,15 +95924,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.8,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
-     "dur": 2.8,
+     "dur": 3.12,
      "asr_match": 1.0
     },
     {
-     "dur": 2.64,
+     "dur": 2.88,
      "asr_match": 1.0
     }
    ]
@@ -95939,15 +95954,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.04,
+     "dur": 3.6,
      "asr_match": 1.0
     },
     {
-     "dur": 2.96,
+     "dur": 3.68,
      "asr_match": 1.0
     },
     {
-     "dur": 3.04,
+     "dur": 3.6,
      "asr_match": 1.0
     }
    ]
@@ -95969,15 +95984,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.04,
+     "dur": 3.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
      "asr_match": 0.857
     },
     {
-     "dur": 3.04,
-     "asr_match": 0.857
-    },
-    {
-     "dur": 2.96,
+     "dur": 3.2,
      "asr_match": 0.857
     }
    ]
@@ -95999,15 +96014,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.68,
+     "dur": 3.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.04,
      "asr_match": 1.0
     },
     {
      "dur": 3.76,
-     "asr_match": 1.0
-    },
-    {
-     "dur": 3.52,
      "asr_match": 1.0
     }
    ]
@@ -96029,15 +96044,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.32,
-     "asr_match": 1.0
-    },
-    {
      "dur": 2.56,
      "asr_match": 1.0
     },
     {
-     "dur": 2.16,
+     "dur": 3.04,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.12,
      "asr_match": 1.0
     }
    ]
@@ -96059,15 +96074,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.48,
+     "dur": 2.72,
      "asr_match": 1.0
     },
     {
-     "dur": 2.56,
+     "dur": 2.72,
      "asr_match": 1.0
     },
     {
-     "dur": 2.48,
+     "dur": 3.04,
      "asr_match": 1.0
     }
    ]
@@ -96089,15 +96104,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.44,
+     "dur": 3.28,
      "asr_match": 1.0
     },
     {
-     "dur": 3.84,
+     "dur": 3.36,
      "asr_match": 1.0
     },
     {
-     "dur": 3.92,
+     "dur": 3.2,
      "asr_match": 1.0
     }
    ]
@@ -96119,15 +96134,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.72,
+     "dur": 3.36,
      "asr_match": 1.0
     },
     {
-     "dur": 2.64,
+     "dur": 3.28,
      "asr_match": 1.0
     },
     {
-     "dur": 2.8,
+     "dur": 3.6,
      "asr_match": 1.0
     }
    ]
@@ -96149,15 +96164,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.96,
+     "dur": 2.88,
      "asr_match": 1.0
     },
     {
-     "dur": 3.36,
+     "dur": 2.88,
      "asr_match": 1.0
     },
     {
-     "dur": 2.32,
+     "dur": 2.88,
      "asr_match": 1.0
     }
    ]
@@ -96179,15 +96194,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.52,
+     "dur": 3.6,
      "asr_match": 1.0
     },
     {
-     "dur": 4.0,
+     "dur": 3.6,
      "asr_match": 1.0
     },
     {
-     "dur": 3.44,
+     "dur": 2.96,
      "asr_match": 1.0
     }
    ]
@@ -96209,15 +96224,15 @@
    ],
    "take_info": [
     {
+     "dur": 4.32,
+     "asr_match": 1.0
+    },
+    {
      "dur": 4.08,
      "asr_match": 1.0
     },
     {
-     "dur": 3.84,
-     "asr_match": 1.0
-    },
-    {
-     "dur": 3.6,
+     "dur": 4.4,
      "asr_match": 1.0
     }
    ]
@@ -96239,15 +96254,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.68,
+     "dur": 3.92,
      "asr_match": 1.0
     },
     {
-     "dur": 3.52,
+     "dur": 3.92,
      "asr_match": 1.0
     },
     {
-     "dur": 3.44,
+     "dur": 3.92,
      "asr_match": 1.0
     }
    ]
@@ -96269,15 +96284,15 @@
    ],
    "take_info": [
     {
-     "dur": 4.0,
+     "dur": 4.24,
      "asr_match": 1.0
     },
     {
-     "dur": 4.0,
+     "dur": 4.24,
      "asr_match": 1.0
     },
     {
-     "dur": 4.0,
+     "dur": 4.48,
      "asr_match": 1.0
     }
    ]
@@ -96299,15 +96314,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.12,
+     "dur": 3.36,
      "asr_match": 1.0
     },
     {
-     "dur": 3.04,
+     "dur": 3.2,
      "asr_match": 1.0
     },
     {
-     "dur": 3.12,
+     "dur": 3.52,
      "asr_match": 1.0
     }
    ]
@@ -96329,15 +96344,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.44,
+     "dur": 3.04,
      "asr_match": 1.0
     },
     {
-     "dur": 3.28,
+     "dur": 2.96,
      "asr_match": 1.0
     },
     {
-     "dur": 3.68,
+     "dur": 2.88,
      "asr_match": 1.0
     }
    ]
@@ -96359,15 +96374,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.36,
+     "dur": 4.24,
      "asr_match": 1.0
     },
     {
-     "dur": 3.44,
+     "dur": 4.16,
      "asr_match": 1.0
     },
     {
-     "dur": 3.28,
+     "dur": 4.08,
      "asr_match": 1.0
     }
    ]
@@ -96389,15 +96404,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.68,
+     "dur": 4.64,
      "asr_match": 1.0
     },
     {
-     "dur": 3.68,
+     "dur": 4.8,
      "asr_match": 1.0
     },
     {
-     "dur": 3.92,
+     "dur": 4.88,
      "asr_match": 1.0
     }
    ]
@@ -96419,15 +96434,15 @@
    ],
    "take_info": [
     {
-     "dur": 4.56,
-     "asr_match": 1.0
-    },
-    {
      "dur": 4.72,
      "asr_match": 1.0
     },
     {
-     "dur": 4.4,
+     "dur": 4.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.96,
      "asr_match": 1.0
     }
    ]
@@ -96449,11 +96464,11 @@
    ],
    "take_info": [
     {
-     "dur": 3.28,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
-     "dur": 3.2,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
@@ -96479,15 +96494,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.68,
+     "dur": 4.32,
      "asr_match": 1.0
     },
     {
-     "dur": 3.6,
+     "dur": 3.92,
      "asr_match": 1.0
     },
     {
-     "dur": 3.68,
+     "dur": 4.32,
      "asr_match": 1.0
     }
    ]
@@ -96509,16 +96524,16 @@
    ],
    "take_info": [
     {
-     "dur": 4.4,
+     "dur": 4.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.8,
      "asr_match": 1.0
     },
     {
      "dur": 4.16,
-     "asr_match": 0.917
-    },
-    {
-     "dur": 4.16,
-     "asr_match": 0.917
+     "asr_match": 1.0
     }
    ]
   },
@@ -96539,15 +96554,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.48,
+     "dur": 3.12,
      "asr_match": 1.0
     },
     {
-     "dur": 2.56,
+     "dur": 3.04,
      "asr_match": 1.0
     },
     {
-     "dur": 2.48,
+     "dur": 2.96,
      "asr_match": 1.0
     }
    ]
@@ -96569,15 +96584,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.12,
-     "asr_match": 1.0
-    },
-    {
      "dur": 3.04,
      "asr_match": 1.0
     },
     {
-     "dur": 2.88,
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.56,
      "asr_match": 1.0
     }
    ]
@@ -96599,15 +96614,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.36,
+     "dur": 4.0,
      "asr_match": 1.0
     },
     {
-     "dur": 3.28,
+     "dur": 3.84,
      "asr_match": 1.0
     },
     {
-     "dur": 3.6,
+     "dur": 3.84,
      "asr_match": 1.0
     }
    ]
@@ -96629,15 +96644,15 @@
    ],
    "take_info": [
     {
-     "dur": 2.32,
+     "dur": 3.04,
      "asr_match": 1.0
     },
     {
-     "dur": 2.24,
+     "dur": 2.8,
      "asr_match": 1.0
     },
     {
-     "dur": 2.16,
+     "dur": 4.0,
      "asr_match": 1.0
     }
    ]
@@ -96659,15 +96674,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.2,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
-     "dur": 3.2,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
-     "dur": 3.12,
+     "dur": 3.44,
      "asr_match": 1.0
     }
    ]
@@ -96689,15 +96704,15 @@
    ],
    "take_info": [
     {
-     "dur": 4.08,
+     "dur": 3.12,
      "asr_match": 1.0
     },
     {
-     "dur": 3.84,
+     "dur": 3.76,
      "asr_match": 1.0
     },
     {
-     "dur": 4.16,
+     "dur": 3.04,
      "asr_match": 1.0
     }
    ]
@@ -96719,15 +96734,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.92,
+     "dur": 4.16,
      "asr_match": 0.933
     },
     {
-     "dur": 4.24,
+     "dur": 4.56,
      "asr_match": 0.933
     },
     {
-     "dur": 4.4,
+     "dur": 5.04,
      "asr_match": 0.933
     }
    ]
@@ -96749,15 +96764,15 @@
    ],
    "take_info": [
     {
-     "dur": 4.08,
+     "dur": 4.72,
      "asr_match": 1.0
     },
     {
-     "dur": 4.08,
+     "dur": 4.72,
      "asr_match": 1.0
     },
     {
-     "dur": 4.16,
+     "dur": 4.64,
      "asr_match": 1.0
     }
    ]
@@ -96779,16 +96794,16 @@
    ],
    "take_info": [
     {
-     "dur": 4.24,
+     "dur": 4.88,
      "asr_match": 1.0
     },
     {
-     "dur": 4.08,
-     "asr_match": 0.917
+     "dur": 4.88,
+     "asr_match": 1.0
     },
     {
-     "dur": 4.08,
-     "asr_match": 0.917
+     "dur": 5.12,
+     "asr_match": 1.0
     }
    ]
   },
@@ -96809,15 +96824,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.36,
+     "dur": 3.44,
      "asr_match": 1.0
     },
     {
-     "dur": 2.96,
+     "dur": 3.04,
      "asr_match": 1.0
     },
     {
-     "dur": 3.6,
+     "dur": 3.92,
      "asr_match": 1.0
     }
    ]
@@ -96839,7 +96854,7 @@
    ],
    "take_info": [
     {
-     "dur": 4.08,
+     "dur": 4.56,
      "asr_match": 0.818
     },
     {
@@ -96869,16 +96884,16 @@
    ],
    "take_info": [
     {
-     "dur": 3.6,
+     "dur": 3.52,
      "asr_match": 1.0
     },
     {
-     "dur": 3.36,
+     "dur": 4.56,
      "asr_match": 1.0
     },
     {
-     "dur": 3.68,
-     "asr_match": 1.0
+     "dur": 4.24,
+     "asr_match": 0.957
     }
    ]
   },
@@ -96899,15 +96914,15 @@
    ],
    "take_info": [
     {
+     "dur": 3.6,
+     "asr_match": 0.87
+    },
+    {
+     "dur": 3.6,
+     "asr_match": 0.87
+    },
+    {
      "dur": 3.52,
-     "asr_match": 0.87
-    },
-    {
-     "dur": 3.76,
-     "asr_match": 0.87
-    },
-    {
-     "dur": 3.44,
      "asr_match": 0.87
     }
    ]
@@ -96929,15 +96944,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.6,
+     "dur": 4.32,
      "asr_match": 1.0
     },
     {
-     "dur": 3.52,
+     "dur": 4.32,
      "asr_match": 1.0
     },
     {
-     "dur": 3.68,
+     "dur": 4.32,
      "asr_match": 1.0
     }
    ]
@@ -96963,11 +96978,11 @@
      "asr_match": 1.0
     },
     {
-     "dur": 3.84,
+     "dur": 3.76,
      "asr_match": 1.0
     },
     {
-     "dur": 4.16,
+     "dur": 4.56,
      "asr_match": 1.0
     }
    ]
@@ -96989,15 +97004,15 @@
    ],
    "take_info": [
     {
-     "dur": 3.12,
-     "asr_match": 1.0
+     "dur": 3.6,
+     "asr_match": 0.96
     },
     {
-     "dur": 3.52,
+     "dur": 3.28,
      "asr_match": 0.88
     },
     {
-     "dur": 3.6,
+     "dur": 3.12,
      "asr_match": 0.88
     }
    ]
@@ -97019,15 +97034,15 @@
    ],
    "take_info": [
     {
-     "dur": 4.56,
+     "dur": 5.36,
      "asr_match": 1.0
     },
     {
-     "dur": 4.56,
+     "dur": 4.96,
      "asr_match": 1.0
     },
     {
-     "dur": 4.4,
+     "dur": 6.0,
      "asr_match": 1.0
     }
    ]
@@ -97049,15 +97064,705 @@
    ],
    "take_info": [
     {
-     "dur": 4.64,
+     "dur": 4.72,
      "asr_match": 1.0
     },
     {
-     "dur": 4.8,
+     "dur": 4.4,
      "asr_match": 1.0
     },
     {
-     "dur": 4.8,
+     "dur": 4.32,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_chair_01",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_chair",
+   "text": "Pick up. It's me. You did well.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_chair_01_0.vag",
+    "vag/end_chair_01_1.vag",
+    "vag/end_chair_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.68,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.52,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.84,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_chair_02",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_chair",
+   "text": "Every one of them. Even hers.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_chair_02_0.vag",
+    "vag/end_chair_02_1.vag",
+    "vag/end_chair_02_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.04,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.88,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.88,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_chair_03",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_chair",
+   "text": "Nobody upstairs. Never was.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_chair_03_0.vag",
+    "vag/end_chair_03_1.vag",
+    "vag/end_chair_03_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.2,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.36,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_chair_04",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_chair",
+   "text": "The chair's yours. I'm off home.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_chair_04_0.vag",
+    "vag/end_chair_04_1.vag",
+    "vag/end_chair_04_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.12,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.12,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.12,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_tone_01",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_tone",
+   "text": "Pick up. It's me. Obviously.",
+   "tag": "tired",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_tone_01_0.vag",
+    "vag/end_tone_01_1.vag",
+    "vag/end_tone_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.12,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.36,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_tone_02",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_tone",
+   "text": "Nobody upstairs. Never was.",
+   "tag": "tired",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_tone_02_0.vag",
+    "vag/end_tone_02_1.vag",
+    "vag/end_tone_02_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.04,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.04,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.96,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_tone_03",
+   "voice": "sup",
+   "tier": "corporate",
+   "kind": "end_tone",
+   "text": "You want to stop? Then stop.",
+   "tag": "tired",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_tone_03_0.vag",
+    "vag/end_tone_03_1.vag",
+    "vag/end_tone_03_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_out_01",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "end_out",
+   "text": "I'm out.",
+   "tag": "nervous",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_out_01_0.vag",
+    "vag/end_out_01_1.vag",
+    "vag/end_out_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 1.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 1.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 1.12,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_street_01",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "end_street",
+   "text": "You kept the note. I knew it.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_street_01_0.vag",
+    "vag/end_street_01_1.vag",
+    "vag/end_street_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_street_02",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "end_street",
+   "text": "Ground floor. The door, no sign.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_street_02_0.vag",
+    "vag/end_street_02_1.vag",
+    "vag/end_street_02_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.6,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.44,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.36,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_street_03",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "end_street",
+   "text": "Nobody uses it. Nobody checks.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_street_03_0.vag",
+    "vag/end_street_03_1.vag",
+    "vag/end_street_03_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 3.2,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.2,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.12,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_street_04",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "end_street",
+   "text": "Don't make his call. Just walk.",
+   "tag": "neutral",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_street_04_0.vag",
+    "vag/end_street_04_1.vag",
+    "vag/end_street_04_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "end_hire_01",
+   "voice": "c62",
+   "tier": "corporate",
+   "kind": "end_hire",
+   "text": "Hi. I'm new. I don't remember applying.",
+   "tag": "nervous",
+   "delivery": "neutral",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/end_hire_01_0.vag",
+    "vag/end_hire_01_1.vag",
+    "vag/end_hire_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 4.4,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.4,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.48,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_call_01",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_call",
+   "text": "So you're the one.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_call_01_0.vag",
+    "vag/note_call_01_1.vag",
+    "vag/note_call_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 1.28,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 1.36,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 1.2,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_call_02",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_call",
+   "text": "One floor up. They own me too.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_call_02_0.vag",
+    "vag/note_call_02_1.vag",
+    "vag/note_call_02_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_call_03",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_call",
+   "text": "Get yourself promoted. Small business. I'll leave a note.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_call_03_0.vag",
+    "vag/note_call_03_1.vag",
+    "vag/note_call_03_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 4.32,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.32,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 4.48,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_01",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "The numbers that click? Old desks.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_01_0.vag",
+    "vag/note_beat_01_1.vag",
+    "vag/note_beat_01_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 3.04,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_02",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "He asked about you. Keep it up.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_02_0.vag",
+    "vag/note_beat_02_1.vag",
+    "vag/note_beat_02_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_03",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "They moved my desk. Soon now.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_03_0.vag",
+    "vag/note_beat_03_1.vag",
+    "vag/note_beat_03_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_04",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "I'm out. Get promoted. Follow.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_04_0.vag",
+    "vag/note_beat_04_1.vag",
+    "vag/note_beat_04_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.8,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_05",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "I called them twice. Now nobody can.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_05_0.vag",
+    "vag/note_beat_05_1.vag",
+    "vag/note_beat_05_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.96,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.88,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.88,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_06",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "Read the new book. Then the old.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_06_0.vag",
+    "vag/note_beat_06_1.vag",
+    "vag/note_beat_06_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.56,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    }
+   ]
+  },
+  {
+   "id": "note_beat_07",
+   "voice": "note",
+   "tier": "corporate",
+   "kind": "note_beat",
+   "text": "Corridor's end. One more number.",
+   "tag": "whisper",
+   "delivery": "hush",
+   "note": "scene line, played in order",
+   "set": 4,
+   "takes": [
+    "vag/note_beat_07_0.vag",
+    "vag/note_beat_07_1.vag",
+    "vag/note_beat_07_2.vag"
+   ],
+   "take_info": [
+    {
+     "dur": 2.72,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.64,
+     "asr_match": 1.0
+    },
+    {
+     "dur": 2.88,
      "asr_match": 1.0
     }
    ]

@@ -31538,5 +31538,235 @@
   "tag": "amused",
   "delivery": "neutral",
   "note": ""
+ },
+ {
+  "id": "end_chair_01",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_chair",
+  "text": "Pick up. It's me. You did well.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_chair_02",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_chair",
+  "text": "Every one of them. Even hers.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_chair_03",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_chair",
+  "text": "Nobody upstairs. Never was.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_chair_04",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_chair",
+  "text": "The chair's yours. I'm off home.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_tone_01",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_tone",
+  "text": "Pick up. It's me. Obviously.",
+  "tag": "tired",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_tone_02",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_tone",
+  "text": "Nobody upstairs. Never was.",
+  "tag": "tired",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_tone_03",
+  "voice": "sup",
+  "tier": "corporate",
+  "kind": "end_tone",
+  "text": "You want to stop? Then stop.",
+  "tag": "tired",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_out_01",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "end_out",
+  "text": "I'm out.",
+  "tag": "nervous",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_street_01",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "end_street",
+  "text": "You kept the note. I knew it.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_street_02",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "end_street",
+  "text": "Ground floor. The door, no sign.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_street_03",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "end_street",
+  "text": "Nobody uses it. Nobody checks.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_street_04",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "end_street",
+  "text": "Don't make his call. Just walk.",
+  "tag": "neutral",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "end_hire_01",
+  "voice": "c62",
+  "tier": "corporate",
+  "kind": "end_hire",
+  "text": "Hi. I'm new. I don't remember applying.",
+  "tag": "nervous",
+  "delivery": "neutral",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_call_01",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_call",
+  "text": "So you're the one.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_call_02",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_call",
+  "text": "One floor up. They own me too.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_call_03",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_call",
+  "text": "Get yourself promoted. Small business. I'll leave a note.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_01",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "The numbers that click? Old desks.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_02",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "He asked about you. Keep it up.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_03",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "They moved my desk. Soon now.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_04",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "I'm out. Get promoted. Follow.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_05",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "I called them twice. Now nobody can.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_06",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "Read the new book. Then the old.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
+ },
+ {
+  "id": "note_beat_07",
+  "voice": "note",
+  "tier": "corporate",
+  "kind": "note_beat",
+  "text": "Corridor's end. One more number.",
+  "tag": "whisper",
+  "delivery": "hush",
+  "note": "scene line, played in order"
  }
 ]

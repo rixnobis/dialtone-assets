@@ -5,7 +5,7 @@ them, the supervisor who checks your numbers, and the insider who leaves you sti
 [dialtone](https://github.com/rixnobis/dialtone) is the proof of concept that plays them; the game works
 without any of this.
 
-The bank holds 3198 lines in 63 voices, up to three takes each, as 8000 Hz SPU ADPCM VAGs in `vag/`.
+The bank holds 3221 lines in 64 voices, up to three takes each, as 8000 Hz SPU ADPCM VAGs in `vag/`.
 The callers' lines were written by several contributors, one writer per caller.
 
 - `manifest.json` is the index a game should read. `voices[]` has each speaker (id, name, `tier`:
@@ -16,7 +16,8 @@ The callers' lines were written by several contributors, one writer per caller.
   a later pass only appends, and bumps `version`.
 - Kinds: `greet` (they pick up), `hangup` (they hang up on you), `nosale` / `sale` (they listened),
   `odd` (an answering machine, a wrong guess about who you are, something at home), `callback` (they
-  remember you), `sup_*` (the supervisor) and `note_*` (the insider's call).
+  remember you), `sup_*` (the supervisor) and `note_*` (the insider's call). `end_*`, `note_call` and `note_beat` are
+  scene lines: a kind's lines are played in id order, one per row on screen.
 - `voices/`: each voice's reference clip, and the delivery references (`_up`, `_hot`, `_low`, `_hush`)
   used for lines tagged that way.
 - `voices.json` and `lines.json` are the render inputs; `tools/bank/` renders them with Qwen3-TTS

@@ -749,10 +749,22 @@
   "age": 55,
   "home": "Board member who dials in to meetings from a golf course.",
   "temper": "Jovial, loud, wind in the microphone, never quite listening.",
-  "instruct": "A man in his mid fifties with a loud, jovial, booming mid-low voice. Low pitch. Hearty and distracted.",
+  "instruct": "A man in his mid fifties with a deep, low bass-baritone voice. Low pitch. Relaxed, unhurried, slightly gravelly.",
   "seed": 5077,
   "f0": 115,
-  "ref_text": "Marcus! Who's this? Hang on, I'm on the ninth. Talk fast, I'm about to tee off and the wind's picking up.",
+  "ref_text": "Marcus Reyes. Who is this? Hold on, I am out on the ninth. Keep it short, the wind is picking up out here.",
+  "tier": "corporate"
+ },
+ {
+  "id": "c62",
+  "name": "The new hire",
+  "age": 23,
+  "home": "First day. Doesn't remember applying.",
+  "temper": "Polite, uncertain, a little too quiet.",
+  "instruct": "A young woman in her early twenties, polite and uncertain, speaking quietly and a little slowly. Soft medium pitch.",
+  "seed": 0,
+  "f0": 205,
+  "ref_text": "Hello. Sorry, I think this is the right number. It's my first day, and nobody told me where to sit.",
   "tier": "corporate"
  }
 ]
