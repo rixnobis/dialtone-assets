@@ -11,7 +11,8 @@ The callers' lines were written by several contributors, one writer per caller.
 - `manifest.json` is the index a game should read. `voices[]` has each speaker (id, name, `tier`:
   residential, small_business or corporate, and the description its voice was designed from).
   `lines[]` has each line (`id`, `voice`, `tier`, `kind`, `text`, a delivery `tag`, and `takes`, the VAG
-  paths). `set` 1 is the first 44 lines, kept under their old ids; `set` 2 is the bulk of the bank; `set` 3 is
+  paths). A take's `dur` is the length of the render before `make_bank.py` trimmed its silence; the VAG is
+  shorter, and its header has the real size. `set` 1 is the first 44 lines, kept under their old ids; `set` 2 is the bulk of the bank; `set` 3 is
   twelve corporate callers for the upper floors (large business and the executives). Ids are stable:
   a later pass only appends, and bumps `version`.
 - Kinds: `greet` (they pick up), `hangup` (they hang up on you), `nosale` / `sale` (they listened),
