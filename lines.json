@@ -31544,7 +31544,7 @@
   "voice": "sup",
   "tier": "corporate",
   "kind": "end_chair",
-  "text": "Pick up. It's me. You did well.",
+  "text": "I knew you'd ring. You do as you're told.",
   "tag": "neutral",
   "delivery": "neutral",
   "note": "scene line, played in order"
@@ -31584,8 +31584,8 @@
   "voice": "sup",
   "tier": "corporate",
   "kind": "end_tone",
-  "text": "Pick up. It's me. Obviously.",
-  "tag": "tired",
+  "text": "You were always going to ring me.",
+  "tag": "neutral",
   "delivery": "neutral",
   "note": "scene line, played in order"
  },
